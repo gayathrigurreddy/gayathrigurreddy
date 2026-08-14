@@ -6,7 +6,7 @@
 - 💻 Interested in Java development and software development
 - 🚀 Building projects to improve my programming skills
 - 📚 Continuously learning and improving my technical skills
-- 💼 Java Intern at CodeAlpha
+- 💼 Completing Java internship projects with CodeAlpha
 
 ## 🛠️ Skills
 
