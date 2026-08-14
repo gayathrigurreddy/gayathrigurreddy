@@ -7,6 +7,7 @@
 - 🚀 Building projects to improve my programming skills
 - 📚 Continuously learning and improving my technical skills
 - 💼 Completing Java internship projects with CodeAlpha
+
 ## 🛠️ Skills
 
 - Java
