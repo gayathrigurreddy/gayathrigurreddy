@@ -1,36 +1,59 @@
-# Hi, I'm Gayathri 👋
+# Hi, I'm Gayathri! 👋
+
+🎓 Computer Science Engineering Student
 
 ## 🌱 About Me
-
-- 🎓 Currently learning Java and Object-Oriented Programming
-- 💻 Interested in Java development and software development
-- 🚀 Building projects to improve my programming skills
-- 📚 Continuously learning and improving my technical skills
+- 💻 Interested in Software Development, Artificial Intelligence, and Cybersecurity
+- 🚀 Building practical projects to improve my programming skills
+- 📚 Continuously learning new technologies
+- 👩‍💻 Working on Java development and Object-Oriented Programming
 - 💼 Completing Java internship projects with CodeAlpha
 
-## 🛠️ Skills
-
-- Java
-- Object-Oriented Programming (OOP)
-- Git & GitHub
-- Basic File Handling
-- Console-based Application Development
+## 🛠️ Technical Skills
+- **Programming Languages:** Python, Java
+- **Database:** SQL, DBMS
+- **Core Concepts:** Object-Oriented Programming (OOP), CRUD Operations
+- **Tools:** Git & GitHub, MS Excel, Google Sheets
+- **Other Skills:** Problem Solving, Teamwork, Communication
 
 ## 📌 Projects
+### 1. Stock Trading Platform
+- Developed a Java-based stock trading simulation.
+- Implemented buy/sell operations and portfolio management.
+- Included transaction tracking and account balance management.
 
-### Student Grade Tracker
-A Java console application for managing student grades and calculating academic results.
+### 2. Hotel Reservation System
+- Built a Java-based hotel reservation application.
+- Implemented room availability, booking, and cancellation.
+- Managed customer and reservation details.
 
-### Stock Trading Platform
-A Java-based stock trading simulation with portfolio tracking, buy/sell operations and profit/loss calculation.
+### 3. Student Grade Tracker
+- Created a Java console application to manage student grades.
+- Implemented academic result calculation and grade tracking.
 
-### Hotel Reservation System
-A Java console application for room availability, booking, cancellation and reservation management.
+### 4. AI Resume Screener
+- Developed an AI-powered application to analyze resumes and identify relevant candidate skills.
 
-## 🎯 Current Goal
+- Helps compare candidate qualifications with job requirements.
 
-To strengthen my Java programming skills and build practical software projects.
+- Designed to make the resume screening process faster and more efficient.
 
-## 📫 Connect with Me
+- Technologies Used: Python, Machine Learning, Natural Language Processing (NLP).
+  
+## 🎯 Career Goal
+To become a skilled software developer by building real-world projects, strengthening my technical skills, and continuously learning new technologies.
 
-GitHub: [@gayathrigurreddy](https://github.com/gayathrigurreddy)
+**Open to:** Full-Time Job Opportunities
+
+## 📜 Certifications
+- SAP Certified – Back-End Developer – ABAP Cloud
+- Fundamentals of Deep Learning – NVIDIA
+- Introduction to Cybersecurity – Cisco Networking Academy
+- Fundamentals of Quantum Computing – AP-WISER
+
+## 📫 Connect With Me
+- **GitHub:** https://github.com/gayathrigurreddy
+- **LinkedIn:** Add your LinkedIn profile URL here
+
+---
+⭐ Thanks for visiting my profile!
