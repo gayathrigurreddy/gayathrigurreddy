@@ -53,7 +53,7 @@ To become a skilled software developer by building real-world projects, strength
 
 ## 📫 Connect With Me
 - **GitHub:** https://github.com/gayathrigurreddy
-- **LinkedIn:** Add your LinkedIn profile URL here
+- **LinkedIn:** https://www.linkedin.com/in/gurreddy-gayathri-2013352bb/
 
 ---
 ⭐ Thanks for visiting my profile!
